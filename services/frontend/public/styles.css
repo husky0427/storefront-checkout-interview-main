@@ -1,0 +1,30 @@
+:root { --fg: #1f2a1f; --muted: #667066; --bg: #f7f6f1; --card: #fff; --accent: #2f6b3a; --bad: #b3261e; --line: #e2e0d6; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 16px; background: var(--card); border-bottom: 1px solid var(--line); }
+header h1 { font-size: 18px; margin: 0; }
+nav a { margin-left: 14px; color: var(--accent); text-decoration: none; font-weight: 600; }
+main { max-width: 1000px; margin: 0 auto; padding: 16px; }
+h2 { margin-top: 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px; }
+.card h3 { margin: 0 0 4px; font-size: 15px; }
+.muted { color: var(--muted); font-size: 13px; }
+.price { font-weight: 700; }
+button { background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: 7px 12px; font: inherit; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+button.secondary { background: #e8e6dc; color: var(--fg); }
+input, select { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; width: 100%; }
+label { display: block; margin: 8px 0 2px; font-weight: 600; font-size: 13px; }
+form.narrow { max-width: 420px; }
+table { width: 100%; border-collapse: collapse; background: var(--card); }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; font-size: 14px; }
+.status { display: inline-block; padding: 2px 8px; border-radius: 999px; font-weight: 700; background: #eee; }
+.status.paid, .status.active, .status.succeeded { background: #d8f0dc; color: #1d5a2a; }
+.status.payment_failed, .status.failed, .status.canceled { background: #f8dad7; color: var(--bad); }
+.status.pending, .status.pending_payment { background: #fbefc9; color: #6b5200; }
+.error { color: var(--bad); }
+.row { display: flex; gap: 8px; align-items: end; flex-wrap: wrap; }
+.row > * { flex: 1; min-width: 120px; }
+section { margin-bottom: 28px; }
+.hint { font-size: 12px; color: var(--muted); }
